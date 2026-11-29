@@ -1,8 +1,4 @@
 #!/bin/sh
-# Despliega la Pokedex en Docker.
-# Uso: ./deploy.sh <ambiente> <puerto_web> <puerto_api>
-# Ejemplo dev:  ./deploy.sh dev  8090 3001
-# Ejemplo prod: ./deploy.sh prod 8095 3002
 set -e
 
 ENV_NAME=$1
