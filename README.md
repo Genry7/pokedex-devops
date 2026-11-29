@@ -1,6 +1,5 @@
 # Pokédex
-
-Taller DevOps e Integración Continua.
+Taller para PRÁCTICAS DEVOPS E INTEGRACIÓN CONTINUA
 
 - `api/`: API en Node.js + Express que consume PokéAPI.
 - `frontend/`: página web servida con nginx.
