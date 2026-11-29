@@ -1,0 +1,17 @@
+# Para probar en tu PC: docker compose up -d --build
+# Jenkins usa deploy.sh, que hace lo mismo con nombres y puertos por ambiente.
+services:
+  api:
+    build: ./api
+    environment:
+      APP_ENV: local
+    ports:
+      - "3000:3000"
+  web:
+    build: ./frontend
+    environment:
+      API_HOST: api
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
