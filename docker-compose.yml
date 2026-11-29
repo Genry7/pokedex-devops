@@ -1,5 +1,3 @@
-# Para probar en tu PC: docker compose up -d --build
-# Jenkins usa deploy.sh, que hace lo mismo con nombres y puertos por ambiente.
 services:
   api:
     build: ./api
