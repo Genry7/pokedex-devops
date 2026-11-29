@@ -1,0 +1,23 @@
+{
+  "name": "pokedex-api",
+  "version": "1.0.0",
+  "description": "API que consume PokeAPI y entrega datos resumidos de Pokemon",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "coverageReporters": ["lcov", "text"],
+    "collectCoverageFrom": ["src/**/*.js", "!src/server.js"]
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
