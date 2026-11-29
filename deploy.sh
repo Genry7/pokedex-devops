@@ -27,6 +27,6 @@ docker run -d --name "$API_NAME" --network "$NETWORK" \
   -e APP_ENV="$ENV_NAME" -p "${API_PORT}:3000" "pokedex-api:${ENV_NAME}"
 
 docker run -d --name "$WEB_NAME" --network "$NETWORK" \
-  -e API_HOST="$API_NAME" -p "${WEB_PORT}:80" "pokedex-web:${ENV_NAME}"
+  -e API_HOST="$API_NAME" -p "${WEB_PORT}:8080" "pokedex-web:${ENV_NAME}"
 
 echo "== Listo: web en http://localhost:${WEB_PORT} | API en http://localhost:${API_PORT}/health =="
